@@ -1,4 +1,4 @@
-# redball4-MELL Red Ball 4 Mod (V1)
+# red-ball-4-mod (redmell)
 
 Мой мод для Red Ball 4: заменена некторых текстур на MELLSTROY-я.
 
